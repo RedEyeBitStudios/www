@@ -22,8 +22,13 @@ body
 	overflow-x: hidden;
 	overflow-y: scroll;
 	scrollbar-width: thin;
+<<<<<<< HEAD
 	font-family: "Inter Tight";
 	font-weight: 300;
+=======
+	font-family: 'Spline Sans', sans-serif;
+	font-weight: 100;
+>>>>>>> 6ef1b98 (Reformatted home page.)
 	color: #b1b1b1;
 	height: max-content;
 
@@ -114,10 +119,18 @@ body
 {
 	width: 100%;
 	float: right;
+<<<<<<< HEAD
 	background-color: #3c3c3c;
 	color: white;
 	font-weight: 300;
 	
+=======
+	margin-top: 150px;
+	height: 50px;
+	background-color: #c40000;
+	color: white;
+	text-align: center;
+>>>>>>> 6ef1b98 (Reformatted home page.)
 	line-height: 50px;
 	border-color: white;
 	border-style: solid;
