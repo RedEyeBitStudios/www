@@ -1,9 +1,19 @@
+<<<<<<< HEAD
 async function fetchAndInsertArticles()
 {
 	const max_articles_limit = 8;
 	
 	let ids = [];
 	let titles = [];
+=======
+const max_articles_limit = 8;
+
+async function fetchAndInsertArticles()
+{
+	let ids = [];
+	let titles = [];
+	let dates = [];
+>>>>>>> 9b72a30 (Added articles.)
 	const locale_placeholder = await async function()
 	{
 		const xml_fetched = (await (await fetch(locale_dir + "locale.xml")).text()).toString();
@@ -27,6 +37,23 @@ async function fetchAndInsertArticles()
 			titles.push(entry.text().toString());
 		}
 	}
+<<<<<<< HEAD
+=======
+	// Load dates.
+	{
+		const xml_fetched = (await (await fetch("data/home-articles.xml")).text()).toString();
+		const xml_doc = $.parseXML(xml_fetched);
+		const articles = $(xml_doc).children().children();
+
+		const articles_count = Math.min(articles.length, max_articles_limit);
+
+		for (let i = 0; i < articles_count; i++)
+		{
+			const entry = $(articles[i]);
+			dates.push(entry.text().toString());
+		}
+	}
+>>>>>>> 9b72a30 (Added articles.)
 
 	// Make entries.
 	let news = $("#home\\:NEWS");
@@ -36,13 +63,21 @@ async function fetchAndInsertArticles()
 		let base = document.createElement("div");
 		base.className = "entry";
 		$(base).on("click", () => {
+<<<<<<< HEAD
 			loadContent("data/articles/" + ids[i] + ".html")
+=======
+			setContentPath("data/articles/" + ids[i] + ".html")
+>>>>>>> 9b72a30 (Added articles.)
 		});
 
 		let date = document.createElement("div");
 		date.className = "entry-date";
+<<<<<<< HEAD
 		const date_str = ids[i][0] + ids[i][1] + "/" + ids[i][2] + ids[i][3] + "/" + ids[i][4] + ids[i][5] + ids[i][6] + ids[i][7];
 		$(date).text(date_str);
+=======
+		$(date).text(dates[i]);
+>>>>>>> 9b72a30 (Added articles.)
 
 		let title = document.createElement("div");
 		title.className = "entry-title";
