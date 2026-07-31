@@ -103,6 +103,7 @@ body
 {
 	width: 100%;
 	float: left;
+<<<<<<< HEAD
 	min-height: calc(100vh - 106px);
 }
 .mail
@@ -117,6 +118,9 @@ body
 .mail:hover
 {
 	color: white;
+=======
+	min-height: calc(100vh - 258px);
+>>>>>>> fc85dc0 (Added article.)
 }
 .footer
 {

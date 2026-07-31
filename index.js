@@ -33,7 +33,7 @@ const locale_dir = function()
 	}
 }();
 //let global_path = "src/home.html";
-let global_path = "data/articles/30072026-0.html";
+//let global_path = "data/articles/30072026-0.html";
 {
 >>>>>>> 9b72a30 (Added articles.)
 	const message = locale_dir.includes("pl") ? "Niewspierana przeglądarka. Strona może nie zachowywać się poprawnie." : "Unsupported browser. Page may not behave properly.";
@@ -102,14 +102,19 @@ async function loadLocale()
 		$(document.getElementById(id_name)).text($(this).text());
 	})
 }
-async function loadContent()
+async function loadContent(path)
 {
-	$("#content").load(global_path);
+	$("#content").load(path);
+	
 	await loadLocale();
 }
 async function setContentPath(path)
 {
+<<<<<<< HEAD
 	global_path = path;
 	await loadContent();
 >>>>>>> 9b72a30 (Added articles.)
+=======
+	await loadContent(path);
+>>>>>>> fc85dc0 (Added article.)
 }

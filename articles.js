@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 async function fetchAndInsertArticles()
 {
 	const max_articles_limit = 8;
@@ -8,12 +9,19 @@ async function fetchAndInsertArticles()
 =======
 const max_articles_limit = 8;
 
+=======
+>>>>>>> fc85dc0 (Added article.)
 async function fetchAndInsertArticles()
 {
+	const max_articles_limit = 8;
+	
 	let ids = [];
 	let titles = [];
+<<<<<<< HEAD
 	let dates = [];
 >>>>>>> 9b72a30 (Added articles.)
+=======
+>>>>>>> fc85dc0 (Added article.)
 	const locale_placeholder = await async function()
 	{
 		const xml_fetched = (await (await fetch(locale_dir + "locale.xml")).text()).toString();
@@ -38,6 +46,7 @@ async function fetchAndInsertArticles()
 		}
 	}
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 	// Load dates.
 	{
@@ -54,6 +63,8 @@ async function fetchAndInsertArticles()
 		}
 	}
 >>>>>>> 9b72a30 (Added articles.)
+=======
+>>>>>>> fc85dc0 (Added article.)
 
 	// Make entries.
 	let news = $("#home\\:NEWS");
@@ -73,11 +84,16 @@ async function fetchAndInsertArticles()
 		let date = document.createElement("div");
 		date.className = "entry-date";
 <<<<<<< HEAD
+<<<<<<< HEAD
 		const date_str = ids[i][0] + ids[i][1] + "/" + ids[i][2] + ids[i][3] + "/" + ids[i][4] + ids[i][5] + ids[i][6] + ids[i][7];
 		$(date).text(date_str);
 =======
 		$(date).text(dates[i]);
 >>>>>>> 9b72a30 (Added articles.)
+=======
+		const date_str = ids[i][0] + ids[i][1] + "/" + ids[i][2] + ids[i][3] + "/" + ids[i][4] + ids[i][5] + ids[i][6] + ids[i][7];
+		$(date).text(date_str);
+>>>>>>> fc85dc0 (Added article.)
 
 		let title = document.createElement("div");
 		title.className = "entry-title";
