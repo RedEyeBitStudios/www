@@ -104,6 +104,7 @@ body
 	width: 100%;
 	float: left;
 <<<<<<< HEAD
+<<<<<<< HEAD
 	min-height: calc(100vh - 106px);
 }
 .mail
@@ -121,11 +122,15 @@ body
 =======
 	min-height: calc(100vh - 258px);
 >>>>>>> fc85dc0 (Added article.)
+=======
+	min-height: calc(100vh - 106px);
+>>>>>>> 65d7555 (Added responsive styling.)
 }
 .footer
 {
 	width: 100%;
 	float: right;
+<<<<<<< HEAD
 <<<<<<< HEAD
 	background-color: #3c3c3c;
 	color: white;
@@ -133,22 +138,32 @@ body
 	
 =======
 	margin-top: 150px;
+=======
+>>>>>>> 65d7555 (Added responsive styling.)
 	height: 50px;
 	background-color: #c40000;
 	color: white;
 	text-align: center;
 >>>>>>> 6ef1b98 (Reformatted home page.)
 	line-height: 50px;
+<<<<<<< HEAD
 	border-color: white;
 	border-style: solid;
 	border-width: 1px 0px 0px 0px;
+=======
+>>>>>>> 65d7555 (Added responsive styling.)
 }
 
 @media screen and (width < 1000px)
 {
 	.main_bar-image
 	{
+<<<<<<< HEAD
 		padding: 10px 0px 10px 0px;
+=======
+		padding-top: 10px;
+		padding-bottom: 10px;
+>>>>>>> 65d7555 (Added responsive styling.)
 		background-repeat: no-repeat;
 		background-position: center;
 		float: left;

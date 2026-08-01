@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <<<<<<< HEAD
+<<<<<<< HEAD
 <root xmlns:home="0x1" xmlns:redona_engine="0x2"
 =======
 <root xmlns:home="0x1"
 >>>>>>> 9b72a30 (Added articles.)
+=======
+<root xmlns:home="0x1" redona_engine="0x2"
+>>>>>>> 65d7555 (Added responsive styling.)
 >
 	<home:PRODUCTS>Redona Engine</home:PRODUCTS>
 	<home:GAMES>Portfolio</home:GAMES>
