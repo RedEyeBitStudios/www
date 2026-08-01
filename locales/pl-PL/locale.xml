@@ -56,6 +56,9 @@
 	<redona_engine:TEXT6>rozszerzalność za pomocą wtyczek</redona_engine:TEXT6>
 	<redona_engine:TEXT7>lub nowsze</redona_engine:TEXT7>
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> 6cc9e02 (Added Redona Engine subsite.)
 	<redona_engine:TEXT8>lub nowszy</redona_engine:TEXT8>
 	<redona_engine:TEXT9>lub nowszy</redona_engine:TEXT9>
 	<redona_engine:REQ1>Architektura</redona_engine:REQ1>
@@ -64,9 +67,12 @@
 	<redona_engine:REQ4>Z obsługą API Vulkan minimum w wersji 1.1 z rozszerzeniami</redona_engine:REQ4>
 	<redona_engine:REQ5>Wolna pamięć</redona_engine:REQ5>
 	<redona_engine:REQ6>Przestrzeń dyskowa</redona_engine:REQ6>
+<<<<<<< HEAD
 =======
 >>>>>>> 9b72a30 (Added articles.)
 =======
 	
 >>>>>>> de2b28e (Fixed non-loading texts.)
+=======
+>>>>>>> 6cc9e02 (Added Redona Engine subsite.)
 </root>
