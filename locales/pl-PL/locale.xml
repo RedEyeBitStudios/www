@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 <root xmlns:home="0x1" xmlns:redona_engine="0x2"
 =======
 <root xmlns:home="0x1"
@@ -8,6 +9,9 @@
 =======
 <root xmlns:home="0x1" redona_engine="0x2"
 >>>>>>> 65d7555 (Added responsive styling.)
+=======
+<root xmlns:home="0x1" xmlns:redona_engine="0x2"
+>>>>>>> de2b28e (Fixed non-loading texts.)
 >
 	<home:PRODUCTS>Redona Engine</home:PRODUCTS>
 	<home:GAMES>Portfolio</home:GAMES>
@@ -37,7 +41,10 @@
 	<home:NEWS_TITLE>Aktualności</home:NEWS_TITLE>
 	<home:ARTICLE_ENTER>Kliknij by sprawdzić</home:ARTICLE_ENTER>
 <<<<<<< HEAD
+<<<<<<< HEAD
 	<home:DOCUMENTS>Dokumenty</home:DOCUMENTS>
+=======
+>>>>>>> de2b28e (Fixed non-loading texts.)
 	<redona_engine:DESCRIPTION1>Wiele silników do produkcji gier oferuje takie same lub więcej funkcji względem Redona Engine, ale nie są idealne. 
 	Głównymi wadami są duża ilość bloatu, mało intuicyjny interfejs oraz brak natywnego wsparcia dla systemów GNU/Linux.</redona_engine:DESCRIPTION1>
 	<redona_engine:SUBTITLE1>Redona wypełnia tę pustkę</redona_engine:SUBTITLE1>
@@ -48,6 +55,7 @@
 	<redona_engine:TEXT5>niskie wymagania sprzętowe</redona_engine:TEXT5>
 	<redona_engine:TEXT6>rozszerzalność za pomocą wtyczek</redona_engine:TEXT6>
 	<redona_engine:TEXT7>lub nowsze</redona_engine:TEXT7>
+<<<<<<< HEAD
 	<redona_engine:TEXT8>lub nowszy</redona_engine:TEXT8>
 	<redona_engine:TEXT9>lub nowszy</redona_engine:TEXT9>
 	<redona_engine:REQ1>Architektura</redona_engine:REQ1>
@@ -58,4 +66,7 @@
 	<redona_engine:REQ6>Przestrzeń dyskowa</redona_engine:REQ6>
 =======
 >>>>>>> 9b72a30 (Added articles.)
+=======
+	
+>>>>>>> de2b28e (Fixed non-loading texts.)
 </root>
