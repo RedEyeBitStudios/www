@@ -159,11 +159,15 @@ body
 	.main_bar-image
 	{
 <<<<<<< HEAD
+<<<<<<< HEAD
 		padding: 10px 0px 10px 0px;
 =======
 		padding-top: 10px;
 		padding-bottom: 10px;
 >>>>>>> 65d7555 (Added responsive styling.)
+=======
+		padding: 10px 0px 10px 0px;
+>>>>>>> 9c7e90c (Fixed wild bar.)
 		background-repeat: no-repeat;
 		background-position: center;
 		float: left;
