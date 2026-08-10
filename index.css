@@ -119,17 +119,21 @@ body
 .mail:hover
 {
 	color: white;
+<<<<<<< HEAD
 =======
 	min-height: calc(100vh - 258px);
 >>>>>>> fc85dc0 (Added article.)
 =======
 	min-height: calc(100vh - 106px);
 >>>>>>> 65d7555 (Added responsive styling.)
+=======
+>>>>>>> eb97d43 (Added email contact.)
 }
 .footer
 {
 	width: 100%;
 	float: right;
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 	background-color: #3c3c3c;
@@ -145,6 +149,11 @@ body
 	color: white;
 	text-align: center;
 >>>>>>> 6ef1b98 (Reformatted home page.)
+=======
+	background-color: #c40000;
+	color: white;
+	
+>>>>>>> eb97d43 (Added email contact.)
 	line-height: 50px;
 <<<<<<< HEAD
 	border-color: white;
