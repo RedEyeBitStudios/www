@@ -117,6 +117,7 @@ async function loadContent(path)
 			loadLocale()
 		}
 	);
+<<<<<<< HEAD
 }
 async function setContentPath(path)
 {
@@ -127,4 +128,6 @@ async function setContentPath(path)
 =======
 	await loadContent(path);
 >>>>>>> fc85dc0 (Added article.)
+=======
+>>>>>>> c7f1b58 (Did some tweaks for main page and added initial Redona API reference page.)
 }
