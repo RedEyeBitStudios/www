@@ -75,10 +75,14 @@ async function fetchAndInsertArticles()
 		base.className = "entry";
 		$(base).on("click", () => {
 <<<<<<< HEAD
+<<<<<<< HEAD
 			loadContent("data/articles/" + ids[i] + ".html")
 =======
 			setContentPath("data/articles/" + ids[i] + ".html")
 >>>>>>> 9b72a30 (Added articles.)
+=======
+			loadContent("data/articles/" + ids[i] + ".html")
+>>>>>>> 1664d74 (New article.)
 		});
 
 		let date = document.createElement("div");

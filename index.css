@@ -1,10 +1,16 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> 1664d74 (New article.)
 @import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&display=swap');
 
 /*@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Trade+Winds&display=swap');*/
 
+<<<<<<< HEAD
 =======
 >>>>>>> bd555bb (Fix for non-loading fonts on Opera GX.)
+=======
+>>>>>>> 1664d74 (New article.)
 @keyframes bar_animation
 {
 	from
@@ -26,12 +32,17 @@ body
 	overflow-y: scroll;
 	scrollbar-width: thin;
 <<<<<<< HEAD
+<<<<<<< HEAD
 	font-family: "Inter Tight";
 	font-weight: 300;
 =======
 	font-family: 'Spline Sans', sans-serif;
 	font-weight: 100;
 >>>>>>> 6ef1b98 (Reformatted home page.)
+=======
+	font-family: "Inter Tight";
+	font-weight: 300;
+>>>>>>> 1664d74 (New article.)
 	color: #b1b1b1;
 	height: max-content;
 
@@ -136,6 +147,7 @@ body
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 	background-color: #3c3c3c;
 	color: white;
 	font-weight: 300;
@@ -151,16 +163,26 @@ body
 >>>>>>> 6ef1b98 (Reformatted home page.)
 =======
 	background-color: #c40000;
+=======
+	background-color: #3c3c3c;
+>>>>>>> 1664d74 (New article.)
 	color: white;
+	font-weight: 300;
 	
 >>>>>>> eb97d43 (Added email contact.)
 	line-height: 50px;
+<<<<<<< HEAD
 <<<<<<< HEAD
 	border-color: white;
 	border-style: solid;
 	border-width: 1px 0px 0px 0px;
 =======
 >>>>>>> 65d7555 (Added responsive styling.)
+=======
+	border-color: white;
+	border-style: solid;
+	border-width: 1px 0px 0px 0px;
+>>>>>>> 1664d74 (New article.)
 }
 
 @media screen and (width < 1000px)
