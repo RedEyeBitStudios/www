@@ -4,17 +4,11 @@ async function fetchAndInsertArticles()
 	
 	let ids = [];
 	let titles = [];
-	const locale_placeholder = await async function()
-	{
-		const xml_fetched = (await (await fetch(locale_dir + "locale.xml")).text()).toString();
-		const xml_doc = $.parseXML(xml_fetched);
-		const articles = $(xml_doc).children();
-		return $(articles.find("home\\:ARTICLE_ENTER")).text().toString();
-	}();
 
 	// Load ids and titles.
 	{
-		const xml_fetched = (await (await fetch(locale_dir + "home-articles.xml")).text()).toString();
+		const xml_fetched = (await (await fetch("src/home-articles.xml")).text()).toString();
+		console.log(xml_fetched);
 		const xml_doc = $.parseXML(xml_fetched);
 		const articles = $(xml_doc).children().children();
 
@@ -29,7 +23,7 @@ async function fetchAndInsertArticles()
 	}
 
 	// Make entries.
-	let news = $("#home\\:NEWS");
+	let news = $("#HOME-NEWS");
 
 	for (let i = 0; i < ids.length; i++)
 	{
@@ -50,7 +44,7 @@ async function fetchAndInsertArticles()
 
 		let check = document.createElement("div");
 		check.className = "entry-check";
-		$(check).text(locale_placeholder);
+		$(check).text("Click to check!");
 
 		base.append(date);
 		base.append(title);
