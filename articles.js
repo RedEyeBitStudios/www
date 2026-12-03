@@ -6,6 +6,7 @@ async function fetchAndInsertArticles()
 	
 	let ids = [];
 	let titles = [];
+<<<<<<< HEAD
 =======
 const max_articles_limit = 8;
 
@@ -29,10 +30,13 @@ async function fetchAndInsertArticles()
 		const articles = $(xml_doc).children();
 		return $(articles.find("home\\:ARTICLE_ENTER")).text().toString();
 	}();
+=======
+>>>>>>> 6d0d4d3 (Port page from multi-language into english only.)
 
 	// Load ids and titles.
 	{
-		const xml_fetched = (await (await fetch(locale_dir + "home-articles.xml")).text()).toString();
+		const xml_fetched = (await (await fetch("src/home-articles.xml")).text()).toString();
+		console.log(xml_fetched);
 		const xml_doc = $.parseXML(xml_fetched);
 		const articles = $(xml_doc).children().children();
 
@@ -67,7 +71,7 @@ async function fetchAndInsertArticles()
 >>>>>>> fc85dc0 (Added article.)
 
 	// Make entries.
-	let news = $("#home\\:NEWS");
+	let news = $("#HOME-NEWS");
 
 	for (let i = 0; i < ids.length; i++)
 	{
@@ -105,7 +109,7 @@ async function fetchAndInsertArticles()
 
 		let check = document.createElement("div");
 		check.className = "entry-check";
-		$(check).text(locale_placeholder);
+		$(check).text("Click to check!");
 
 		base.append(date);
 		base.append(title);

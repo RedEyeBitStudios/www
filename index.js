@@ -1,5 +1,5 @@
-const locale_dir = function()
 {
+<<<<<<< HEAD
 	const locale = navigator.language;
 
 <<<<<<< HEAD
@@ -35,10 +35,12 @@ const locale_dir = function()
 {
 >>>>>>> 9b72a30 (Added articles.)
 	const message = locale_dir.includes("pl") ? "Niewspierana przeglądarka. Strona może nie zachowywać się poprawnie." : "Unsupported browser. Page may not behave properly.";
+=======
+>>>>>>> 6d0d4d3 (Port page from multi-language into english only.)
 	const ua = navigator.userAgent;
 	if (ua.includes("OPRGX") || ua.includes("Opera"))
 	{
-		alert(message);
+		alert("Unsupported browser. Page may not behave properly.");
 	}
 <<<<<<< HEAD
 }
@@ -89,9 +91,9 @@ async function loadContent(path)
 	);
 =======
 }
-
-async function loadLocale()
+function loadContent(path)
 {
+<<<<<<< HEAD
 	const response = await fetch(locale_dir + "locale.xml");
 	if (response.status == 200 && response.ok)
 	{
@@ -130,4 +132,7 @@ async function setContentPath(path)
 >>>>>>> fc85dc0 (Added article.)
 =======
 >>>>>>> c7f1b58 (Did some tweaks for main page and added initial Redona API reference page.)
+=======
+	$("#content").load(path);
+>>>>>>> 6d0d4d3 (Port page from multi-language into english only.)
 }

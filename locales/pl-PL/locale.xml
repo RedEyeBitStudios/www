@@ -2,6 +2,7 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 <root xmlns:home="0x1" xmlns:redona_engine="0x2"
 =======
 <root xmlns:home="0x1"
@@ -57,6 +58,10 @@
 =======
 	<home:DOCUMENTS>Dokumenty</home:DOCUMENTS>
 >>>>>>> c7f1b58 (Did some tweaks for main page and added initial Redona API reference page.)
+=======
+<root xmlns:redona_engine="0x2"
+>
+>>>>>>> 6d0d4d3 (Port page from multi-language into english only.)
 	<redona_engine:DESCRIPTION1>Wiele silników do produkcji gier oferuje takie same lub więcej funkcji względem Redona Engine, ale nie są idealne. 
 	Głównymi wadami są duża ilość bloatu, mało intuicyjny interfejs oraz brak natywnego wsparcia dla systemów GNU/Linux.</redona_engine:DESCRIPTION1>
 	<redona_engine:SUBTITLE1>Redona wypełnia tę pustkę</redona_engine:SUBTITLE1>
