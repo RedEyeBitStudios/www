@@ -57,7 +57,10 @@
 </style>
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 <script src="articles.js"></script>
+=======
+>>>>>>> be4c0c5 (Completely redesigned page architecture.)
 <div style="color: #3c3c3c; font-size: 34px; margin-top: 30px;" class="special_text">
 <<<<<<< HEAD
 	<div style="text-align: center;" class="texts">
@@ -251,9 +254,6 @@
 		News
 	</div>
 	<div style="margin-left: 5%; margin-right: 5%; width: 90%; float: left; overflow-x:auto ; display: flex; gap: 25px;" id="HOME-NEWS">
-		<script>
-			fetchAndInsertArticles();
-		</script>
 	</div>
 </div>
 <div style="width: 100%; float: left; margin-top: 90px; margin-bottom: 90px;">
@@ -347,3 +347,52 @@
 >>>>>>> 6d0d4d3 (Port page from multi-language into english only.)
 	</div>
 </div>
+
+<script type="module" async>
+	const max_articles_limit = 8;
+
+	let ids = [];
+	let titles = [];
+
+	const xml_doc = await $.get("data/home-articles.xml");
+	{
+		const articles = xml_doc.children[0].children;
+
+		const articles_count = Math.min(articles.length, max_articles_limit);
+
+		for (let i = 0; i < articles_count; i++)
+		{
+			const entry = $(articles[i]);
+			ids.push(entry.attr("id").toString());
+			titles.push(entry.text().toString());
+		}
+	}
+	// Make entries.
+	let news = $("#HOME-NEWS");
+
+	for (let i = 0; i < ids.length; i++)
+	{
+		const base = $("<a>");
+		$(base).attr("class", "entry");
+		$(base).attr("href", "index.html?id=src/article.html&article=" + ids[i] + ".html");
+
+		const date = $("<div>");
+		date.attr("class", "entry-date");
+		const date_str = ids[i][0] + ids[i][1] + "/" + ids[i][2] + ids[i][3] + "/" + ids[i][4] + ids[i][5] + ids[i][6] + ids[i][7];
+		$(date).text(date_str);
+
+		const title = $("<div>");
+		title.attr("class", "entry-title");
+		title.html(titles[i]);
+
+		const check = $("<div>");
+		check.attr("class", "entry-check");
+		$(check).text("Click to check!");
+
+		base.append(date);
+		base.append(title);
+		base.append(check);
+
+		news.append(base);
+	}
+</script>

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
 <<<<<<< HEAD
 	const locale = navigator.language;
@@ -136,3 +137,5 @@ async function setContentPath(path)
 	$("#content").load(path);
 >>>>>>> 6d0d4d3 (Port page from multi-language into english only.)
 }
+=======
+>>>>>>> be4c0c5 (Completely redesigned page architecture.)

@@ -1,0 +1,58 @@
+<style>
+	h1
+	{
+		width: 100%;
+		font-size: 27px;
+		font-family: 'Science Gothic';
+		font-weight: 500;
+		margin-bottom: 50px;
+		margin-top: 0px;
+	}
+	h2
+	{
+		margin: 0;
+		color: #626262;
+		width: 100%;
+		font-size: 20px;
+		font-weight: 200;
+
+	}
+	h3
+	{
+		width: 100%;
+		float: left;
+		font-weight: 400;
+		font-size: 18px;
+		margin-top: 50px;
+	}
+	#ARTICLE-CONTENT
+	{
+		width: 100%;
+		max-width: 900px;
+		margin: auto;
+		margin-top: 70px;
+		color: #3c3c3c;
+		font-size: 16px;
+	}
+	code
+	{
+		color: #3a3a3a;
+		background-color: #e1e1e1;
+		border-radius: 3px;
+		font-weight: 200;
+		font-family: 'IBM Plex Mono', monospace;
+		font-size: 15px;
+	}
+</style>
+<div id="ARTICLE-CONTENT">
+</div>
+<script>
+	const urlParams = new URL($(location).attr('href')).searchParams;
+	if (urlParams.has("article"))
+	{
+		$.get("articles/" + urlParams.get("article"), function(data)
+		{
+			$("#ARTICLE-CONTENT").html(data);
+		})
+	}
+</script>

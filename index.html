@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
 	<script src="https://code.jquery.com/jquery-4.0.0.js" integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 	<link rel="preconnect" href="locales/pl-PL/locale.xml" crossorigin>
@@ -19,12 +20,14 @@
 >>>>>>> bd555bb (Fix for non-loading fonts on Opera GX.)
 =======
 >>>>>>> 1664d74 (New article.)
+=======
+>>>>>>> be4c0c5 (Completely redesigned page architecture.)
 	<link rel="stylesheet" href="index.css">
-	<script src="index.js"></script>
 	<title>Red Eye Bit Studios</title>
 </head>
 <body>
 	<div class="main_bar">
+<<<<<<< HEAD
 		<div class="main_bar-image" onclick="loadContent('src/home.html')">
 			
 		</div>
@@ -89,9 +92,28 @@
 		</div>
 	</div>
 	<div id="content">
+=======
+		<a class="main_bar-image" href="index.html"></a>
+		<!--
+		<div class="main_bar-entry">
+			Games
+		</div> // Will be uncommented when any game release appear.
+		-->
+		<!--
+		<a class="main_bar-entry" href="index.html?id=src/redona_engine.html">
+			Redona Engine
+		</a> // Will be uncommented when any redona engine release appear.
+		-->
+		<a class="main_bar-entry" href="index.html?id=src/support.html">
+			Support
+		</a>
+
+>>>>>>> be4c0c5 (Completely redesigned page architecture.)
 
 	</div>
+	<div id="content"></div>
 	<div class="footer">
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 		<div style="width: 100%; float: left;">
@@ -99,9 +121,25 @@
 				E-Mail: cppearl@redeyebit.com
 			</a> 
 			<a href="https://github.com/RedEyeBitStudios" class="mail" target="_blank">GitHub</a>
+=======
+		<div style="margin: auto; display: flex; margin-top: 20px; min-width: 320px; width: fit-content;">
+			<div class="footer-entry">
+				<div class="footer-entry-title">Services</div>
+				<div><a class="mail" href="" target="_blank">Games production</a></div>
+				<div><a class="mail" href="" target="_blank">Redona engine licensing</a></div>
+			</div>
+			<div class="footer-entry">
+				<div class="footer-entry-title">Contact</div>
+				<div><a class="mail" href="mailto:cppearl@redeyebit.com" target="_blank">E-Mail: cppearl@redeyebit.com</a></div>
+			</div>
+			<div class="footer-entry">
+				<div class="footer-entry-title">Other links</div>
+				<a class="mail" href="https://github.com/RedEyeBitStudios" target="_blank">GitHub</a>
+			</div>
+>>>>>>> be4c0c5 (Completely redesigned page architecture.)
 		</div>
-		<div style="width: 100%; float: left; height: 50px; text-align: center;">
-			© 2026 RedEyeBit Studios
+		<div style="margin-top: 20px; line-height: 40px; height: 40px; font-size: 12px;">
+			© 2026-2027 Red Eye Bit Studios
 		</div>
 =======
 		<div style="width: 100%; float: left; height: 50px; text-align: center;">
@@ -127,7 +165,21 @@
 >>>>>>> c7f1b58 (Did some tweaks for main page and added initial Redona API reference page.)
 	</div>
 	<script>
-		loadContent("src/home.html");
+		{
+			const ua = navigator.userAgent;
+			if (ua.includes("OPRGX") || ua.includes("Opera"))
+			{
+				alert("Unsupported browser. Page may not behave properly.");
+			}
+		}
+		{
+			const urlParams = new URL($(location).attr('href')).searchParams;
+			const content_path = urlParams.has("id") ? urlParams.get("id") : "src/home.html";
+			$.get(content_path, function(data)
+			{
+				$("#content").html(data);
+			})
+		}
 	</script>
 </body>
 </html>
