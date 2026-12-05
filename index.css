@@ -6,7 +6,7 @@
 {
 	from
 	{
-		border-color: inherit;
+		border-color: #c4000000;
 		color: inherit;
 	}
 	to
@@ -20,24 +20,26 @@ body
 	margin: 0px;
 	width: 100%;
 	overflow-x: hidden;
-	overflow-y: scroll;
+	/*overflow-y: scroll;*/
 	scrollbar-width: thin;
 	font-family: "Inter Tight";
 	font-weight: 300;
 	color: #b1b1b1;
-	height: max-content;
+	min-height: 100vh;
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
 
 	-webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
 }
 .main_bar
 {
-	float: left; 
-	width: 100%; 
-	height: fit-content;
+	width: 100%;
+	height: max-content;
+	display: flex;
 	box-shadow: 0px 0px 20px rgb(102, 102, 102);
 	font-weight: 300;
-
 	background-color: #3c3c3c;
 }
 .background_image_generic
@@ -50,40 +52,34 @@ body
 {
 	padding-left: 8px;
 	padding-right: 8px;
-	background-size: contain; 
+	background-size: contain;
 	background-repeat: no-repeat;
 	background-position: center;
-	float: left;
+
 	background-image: url('https://storage.googleapis.com/red_eye_bit_studios-public/www/redeyebit-icon.svg');
 	width: 58px;
-	height: 58px;
 	vertical-align: middle;
 	background-color: white;
 	cursor: pointer;
 }
-.main_bar-content
+.main_bar-entry
 {
-	float: left;
-	width: calc(100% - 74px);
-	height: 50px;
-	
+	background-color: #00000000;
 	border-style: solid;
 	border-color: #c4000000;
 	border-width: 0px 0px 8px 0px;
-}
-.main_bar-entry
-{
-	background-color: inherit;
+
 	color: inherit;
 	text-align: center;
-	line-height: 57px;
+	line-height: 50px;
 	font-size: 17px;
-	height: 50px;
+
+	padding-top: 7px;
 	padding-left: 20px;
 	padding-right: 20px;
-	display: inline-block;
+
 	cursor: pointer;
-	border: inherit;
+	width: fit-content;
 }
 .main_bar-entry:hover
 {
@@ -93,18 +89,14 @@ body
 }
 #content
 {
+	flex: 1;
 	width: 100%;
-	float: left;
-	min-height: calc(100vh - 106px);
+	height: fit-content;
 }
 .mail
 {
-	text-align: left;
-	background-color: inherit;
-	color: #b1b1b1;
-	text-decoration: none;
-	margin: 0px 30px 0px 30px;
-	height: 50px;
+	background-color: #00000000;
+	color: inherit;
 }
 .mail:hover
 {
@@ -113,17 +105,35 @@ body
 .footer
 {
 	width: 100%;
-	float: right;
 	background-color: #3c3c3c;
-	color: white;
+	color: #b1b1b1;
 	font-weight: 300;
-	
-	line-height: 50px;
-	border-color: white;
-	border-style: solid;
-	border-width: 1px 0px 0px 0px;
+	text-align: center;
+	border: none;
+	display: flex;
+	flex-direction: column;
+	line-height: 20px;
+	font-size: 15px;
 }
-
+.footer-entry
+{
+	width: calc(300px - 60px);
+	text-align: left;
+	margin-left: 10px;
+	margin-right: 10px;
+}
+.footer-entry-title
+{
+	font-weight: 500;
+	margin: 0;
+	font-size: 15px;
+	margin-bottom: 5px;
+}
+a
+{
+	text-decoration: none;
+	color: inherit;
+}
 @media screen and (width < 1000px)
 {
 	.main_bar-image
@@ -131,21 +141,12 @@ body
 		padding: 10px 0px 10px 0px;
 		background-repeat: no-repeat;
 		background-position: center;
-		float: left;
 		background-image: url('https://storage.googleapis.com/red_eye_bit_studios-public/www/redeyebit-logo-1920.png');
 		width: 100%;
 		max-height: 40px;
 		background-color: white;
 		cursor: pointer;
-	}
-	.main_bar-content
-	{
-		width: 100%;
-		height: fit-content;
-		margin-top: 5px;
-		margin-bottom: 5px;
-
-		border-width: 0px;
+		opacity: 1.0;
 	}
 	.main_bar-entry
 	{
@@ -157,9 +158,5 @@ body
 		height: fit-content;
 		display: block;
 		border: inherit;
-	}
-	#content
-	{
-		min-height: calc(100vh - 320px);
 	}
 }

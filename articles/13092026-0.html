@@ -1,0 +1,62 @@
+<link rel="stylesheet" href="article.css">
+
+
+<div style="margin-left: 10%; margin-right: 10%; width: 80%; margin-top: 110px; margin-bottom: 70px; float: left; height: 100%;">
+	<div id="article_date">13/09/2026</div>
+	<div id="article_title">Development advances: milestone 0.0.1 accomplished</div>
+	<div class="subtitle" style="margin-top: 0px;">
+		RDN API got new helpers
+	</div>
+	<div class="article_text">
+		<code>class Plugin</code> loading dynamic libraries.<br />
+		<code>enum class E_ModeIO</code> modification of interaction with I/O.<br />
+		<code>class FileView</code><br />
+		<code>class FileDescriptor</code> doing such operations on files; recommended, more user-friendly interface than <code>std::fstream</code>.<br />
+		<code>class ConfigINI</code> loading and writing INI files - configuration files specifically.<br />
+		<code>class Exception</code> more user-friendly alternative for <code>std::runtime_error</code>.<br />
+		<code>class Locale</code> loading and writing INI files - language translations files specifically.<br />
+	</div>
+	<div class="subtitle">... and not only</div>
+	<div class="article_text">
+		<code>struct IF_MetaInfo</code> general informations about application<br />
+		<code>class AppInstance</code> represents application<br />
+		<code>class I_Globals</code> global interface of application<br />
+		<code>AppInstance::startup</code> application's initialization logic<br />
+		<code>I_Globals::engineMetaInfo</code> general informations about engine<br />
+		<code>I_Globals::appMetaInfo</code> general informations about application<br />
+		<code>I_Globals::requestQuit</code> requests application's exit<br />
+		<code>I_Globals::localeUserPreferred</code> translation language preferred by the user<br />
+		<code>I_Globals::localeInstalled</code> installed language translations<br />
+		<code>I_Globals::localeSet</code> sets translation language<br />
+		<code>I_Globals::localeQuery</code> requests indexed language translation<br />
+	</div>
+	<div class="subtitle" id="TEXT-35"></div>
+	<div class="article_text">
+		<code>engine.log.file</code> logging to file. Possible options: <code>true</code>/<code>false</code><br />
+		<code>engine.graphics.force_hardware</code> <span id="TEXT-7"></span>: <code>true</code>/<code>false</code><br />
+		<code>engine.graphics.offscreen</code> <span id="TEXT-8"></span>: <code>true</code>/<code>false</code><br />
+		<code>engine.graphics.profile</code> <span id="TEXT-9"></span>: <code>vulkan</code><br />
+		<code>engine.graphics.debug_mode</code> <span id="TEXT-10"></span>: <code>true</code>/<code>false</code><br />
+	</div>
+	<div class="subtitle" id="TEXT-36"></div>
+	<div class="subtitle" style="font-size: 16px; margin-top: 0px;">pl_PL</div>
+	<div class="article_text">
+		<span id="TEXT-11"></span> <code>1-2</code><br />
+		<span id="TEXT-12"></span> <code>1536-1539</code><br />
+	</div>
+	<div class="subtitle" id="TEXT-37"></div>
+	<div class="article_text">
+		<code>1-255</code> <span id="TEXT-13"></span>.<br />
+		<code>256-1535</code> <span id="TEXT-14"></span>.<br />
+		<code>1536-4095</code> <span id="TEXT-15"></span>.<br />
+		<code>4096-32767</code> <span id="TEXT-16"></span>.
+	</div>
+	<div class="subtitle" id="TEXT-38"></div>
+	<div class="article_text">
+		<code>class AppData</code> <span id="TEXT-28"></span><br />
+		<code>class Graphics</code> <span id="TEXT-29"></span><br />
+		<code>class LocaleData</code> <span id="TEXT-30"></span><br />
+		<code>class Output</code> <span id="TEXT-31"></span><br />
+		<code>class SettingsCache</code> <span id="TEXT-32"></span><br />
+	</div>
+</div>
