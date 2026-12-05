@@ -117,7 +117,7 @@ body
 }
 .footer-entry
 {
-	width: calc(300px - 60px);
+	width: 280px;
 	text-align: left;
 	margin-left: 10px;
 	margin-right: 10px;
