@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,48 +9,59 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link rel="preconnect" href="locales/pl-PL/locale.xml" crossorigin>
 	<link rel="stylesheet" href="index.css">
-	<script src="index.js"></script>
 	<title>Red Eye Bit Studios</title>
 </head>
 <body>
 	<div class="main_bar">
-		<div class="main_bar-image" onclick="loadContent('src/home.html')">
-			
+		<div class="main_bar-image" style="cursor: default;"></div>
+		<a class="main_bar-entry" href="index.html">
+			Home
+		</a>
+		<div class="main_bar-entry" style="display: none;">
+			Games
 		</div>
-		<div class="main_bar-content">
-			<div class="main_bar-entry" id="home:PRODUCTS" onclick="loadContent('src/redona_engine.html')">
-				
-			</div>
-			<!--
-			<div class="main_bar-entry" id="home:GAMES">
-				
-			</div>-->
-			<div class="main_bar-entry" id="home:DOCUMENTS" onclick="loadContent('src/references.html')">
-				
-			</div>
-			<!--
-			<div class="main_bar-entry" id="home:SUPPORT" onclick="setContentPath('src/support.html')">
-				
-			</div>
-			-->
-		</div>
+		<a class="main_bar-entry" href="index.html?id=src/redona_engine.html" style="display: none;">
+			Redona Engine
+		</a>
+		<a class="main_bar-entry" href="index.html?id=src/support.html">
+			Support
+		</a>
 	</div>
-	<div id="content">
-
-	</div>
+	<div id="content"></div>
 	<div class="footer">
-		<div style="width: 100%; float: left;">
-			<a href="mailto:cppearl@redeyebit.com" class="mail">
-				E-Mail: cppearl@redeyebit.com
-			</a> 
-			<a href="https://github.com/RedEyeBitStudios" class="mail" target="_blank">GitHub</a>
+		<div class="footer-entry" style="width: 210px; display: none;">
+			<div class="footer-entry-title">Services</div>
+			<div><a class="mail" href="" target="_blank">Games production</a></div>
+			<div><a class="mail" href="" target="_blank">Redona engine licensing</a></div>
 		</div>
-		<div style="width: 100%; float: left; height: 50px; text-align: center;">
-			© 2026 RedEyeBit Studios
+		<div class="footer-entry">
+			<div class="footer-entry-title">Contact</div>
+			<div><a class="mail" href="mailto:cppearl@redeyebit.com" target="_blank">E-Mail: cppearl@redeyebit.com</a></div>
 		</div>
+		<div class="footer-entry">
+			<div class="footer-entry-title">Other links</div>
+			<a class="mail" href="https://github.com/RedEyeBitStudios" target="_blank">GitHub</a>
+		</div>
+	</div>
+	<div class="footer" style="padding-top: 20px; line-height: 40px; height: 40px; font-size: 12px; text-align: center; display: block;">
+		© 2026-2027 Red Eye Bit Studios
 	</div>
 	<script>
-		loadContent("src/home.html");
+		{
+			const ua = navigator.userAgent;
+			if (ua.includes("OPRGX") || ua.includes("Opera"))
+			{
+				alert("Unsupported browser. Page may not behave properly.");
+			}
+		}
+		{
+			const urlParams = new URL($(location).attr('href')).searchParams;
+			const content_path = urlParams.has("id") ? urlParams.get("id") : "src/home.html";
+			$.get(content_path, function(data)
+			{
+				$("#content").html(data);
+			});
+		}
 	</script>
 </body>
 </html>

@@ -1,36 +1,50 @@
 <style>
-	.rebs_image
+	body
 	{
-		text-align: center;
-		height: 250px;
-		float: left;
+		color: #3c3c3c;
+		font-size: 16pt;
+		line-height: 22pt;
 	}
-	.image
+	.section
 	{
-		display: block;
-		float: left;
+		width: 70%;
+		margin: auto;
+		height: fit-content;
+		padding: 70px 0 70px 0;
+		color: inherit;
+		text-align: left;
 	}
-	.texts
+	.line
 	{
-		width: 40%;
-		margin-left: 5%;
-		margin-right: 5%;
-		float: left;
+		margin: auto;
+		background-color: #b1b1b1;
+		height: 2px;
+		width: 70%;
 	}
-	.special_text
+	.home_image
 	{
+
 		width: 100%;
+	}
+	h1, h2
+	{
+		line-height: normal;
 		font-family: 'Science Gothic';
-		float: left;
 		font-weight: 400;
+		font-size: 34pt;
+		margin: 0;
+		margin-bottom: 30px;
+	}
+	h2
+	{
+		color: #c40000;
+		font-size: 25pt;
+		font-style: italic;
+		margin: auto;
 	}
 
 	@media screen and (width < 1000px)
 	{
-		.image
-		{
-			display: none;
-		}
 		.texts
 		{
 			width: 90%;
@@ -39,49 +53,12 @@
 		}
 	}
 </style>
-<script src="articles.js"></script>
-<div style="color: #3c3c3c; font-size: 34px; margin-top: 30px;" class="special_text">
-	<div style="text-align: center;" class="texts">
-		<div style="margin-top: 80px;" id="home:TITLE1">
-			
-		</div>
-		<div style="margin-top: 30px; color: #c40000; font-size: 25px; font-style: italic;" id="home:TITLE2">
-			
-		</div>
-	</div>
-	<div style="margin-left: 5%; width: 40%; text-align: center; height: 180px; margin-top: 40px;" class="image">
-		<div style="float: left; background-image: url('https://storage.googleapis.com/red_eye_bit_studios-public/www/redeyebit-logo-1920.png'); width: 100%; height: 100%; background-repeat: no-repeat;
-		background-position: center; background-size: contain;"></div>
-	</div>
-</div>
-<div style="width: 100%; float: left; margin-top: 130px; padding-top: 100px; padding-bottom: 120px; background-color: #202020; border-color: #c40000; border-style: solid; border-width: 2px 0px 0px 0px;">
-	<div style="width: 100%; text-align: center; color: #ff0000; font-weight: 300; font-size: 20px; margin-bottom: 10px;" id="home:SUBTITLE3"></div>
-	<div style="text-align: center; font-size: 36px; margin-bottom: 30px;" class="special_text" id="home:TITLE3"></div>
-	<div style="margin: 0px 10% 0px 10%; width: 80%; text-align: center; font-size: 18px; margin-top: 20px;" id="home:DESCRIPTION3">
-		 
-	</div>
-</div>
-<div style="color: #3c3c3c; font-size: 34px; margin-top: 100px; margin-bottom: 80px; text-align: center;" class="special_text">
-	<div style="margin-left: 5%; margin-right: 5%; width: 40%; text-align: center; height: 180px; margin-top: 40px;" class="image">
-		<div style="float: left; background-image: url('https://storage.googleapis.com/red_eye_bit_studios-public/www/redona-engine-full_logo-1280x640.png'); width: 100%; height: 100%; background-repeat: no-repeat;
-		background-position: center; background-size: contain;"></div>
-	</div>
-	<div style="text-align: center;" class="texts">
-		<div style="margin-top: 80px; color: #3c3c3c; font-size: 25px;" id="home:TITLE4">
-			
-		</div>
-		<div style="margin-top: 30px; color: #c40000; font-size: 25px; font-style: italic;" id="home:TITLE5">
-			
-		</div>
-	</div>
-	
-</div>
 <style>
 	@keyframes entry_animation
 	{
 		from
 		{
-			border-color: #c4000000;
+			border-color: #b1b1b1;
 		}
 		to
 		{
@@ -95,12 +72,13 @@
 		width: 100%;
 		height: 150px;
 		background-color: white;
-		border-color: #ff000000;
+		border-color: #b1b1b1;
 		border-style: solid;
-		border-width: 0px 0px 12px 0px;
+		border-width: 1px 1px 12px 1px;
 		cursor: pointer;
 		color: #3c3c3c;
 		margin-bottom: 10px;
+		line-height: normal;
 	}
 	.entry:hover
 	{
@@ -123,8 +101,9 @@
 		margin-left: 5%;
 		width: 90%;
 		float: left;
-		font-weight: 700;
-		font-size: 22px;
+		font-weight: 600;
+		font-size: 20px;
+		height: 70px;
 	}
 	.entry-check
 	{
@@ -136,21 +115,95 @@
 		font-weight: 300;
 		color: #c40000;
 	}
+	@media screen and (width < 1000px) {
+		.section
+		{
+			width: 100%;
+			padding: 40px 0 40px 0;
+		}
+		h1
+		{
+			font-size: 15pt;
+		}
+		h2
+		{
+			font-size: 8pt;
+		}
+
+	}
 </style>
-<div style="width: 100%; float: left; background-color: #202020; padding-top: 90px; padding-bottom: 90px; margin-top: 100px; border-color: #c40000; border-style: solid; border-width: 2px 0px 2px 0px;">
-	<div style="width: 70%; margin-left: 15%; margin-right: 15%; font-size: 34px; text-align: center; margin-bottom: 70px;" id="home:NEWS_TITLE" class="special_text">
-		
-	</div>
-	<div style="margin-left: 5%; margin-right: 5%; width: 90%; float: left; overflow-x:auto ; display: flex; gap: 25px;" id="home:NEWS">
-		<script>
-			fetchAndInsertArticles();
-		</script>
+<div class="section" style="display: flex; flex-direction: column;">
+	<h1 style="margin: auto;">Red Eye Bit Studios presents</h1>
+	<h2 style="margin: auto;">Fresh quality of software in computer games industry</h2>
+</div>
+<div class="line"></div>
+<div class="section">
+	<h1>Redona Engine</h1>
+	<div>
+		Has been designed around production high-performance applications and computer games.
+		Native production on GNU/Linux systems guarantees production in very stable environment.
+		Additionally stands out with low hardware requirements, which results in production on low-performance machines possible.
 	</div>
 </div>
-<div style="width: 100%; float: left; margin-top: 90px; margin-bottom: 90px;">
-	<div style="width: 100%; text-align: center; color: #ff0000; font-weight: 300; font-size: 20px; margin-bottom: 10px;" id="home:TITLE6"></div>
-	<div style="width: 100%; text-align: center; color: #3c3c3c; font-size: 36px; margin-bottom: 40px;" id="home:TITLE7" class="special_text"></div>
-	<div style="margin: auto 20% auto 20%; width: 60%; text-align: center; color: #000000; font-size: 18px; margin-top: 20px;" id="home:TITLE8">
-		
+<div class="line"></div>
+<div class="section">
+	<h1>News</h1>
+	<div style="width: 100%; text-align: left; overflow-x: auto ; display: flex; gap: 25px;" id="HOME-NEWS"></div>
+</div>
+<div class="line"></div>
+<div class="section" style="color: #3c3c3c;">
+	<h1>Why Red Eye Bit Studios?</h1>
+	<div>
+		We are studio that develops both computer game engine software and computer games itself. Our main goal is to reintroduce how good quality of games looks like - without strange bugs and errors.
+		Furthermore, we join to GNU/Linux expansion in game industry within native support.
 	</div>
 </div>
+<script type="module" async>
+	const max_articles_limit = 8;
+
+	let ids = [];
+	let titles = [];
+
+	const xml_doc = await $.get("data/home-articles.xml");
+	{
+		const articles = xml_doc.children[0].children;
+
+		const articles_count = Math.min(articles.length, max_articles_limit);
+
+		for (let i = 0; i < articles_count; i++)
+		{
+			const entry = $(articles[i]);
+			console.log(entry);
+			ids.push(entry.attr("id").toString());
+			titles.push(entry.text().toString());
+		}
+	}
+	// Make entries.
+	let news = $("#HOME-NEWS");
+
+	for (let i = 0; i < ids.length; i++)
+	{
+		const base = $("<a>");
+		$(base).attr("class", "entry");
+		$(base).attr("href", "index.html?id=src/article.html&article=" + ids[i] + ".html");
+
+		const date = $("<div>");
+		date.attr("class", "entry-date");
+		const date_str = ids[i][0] + ids[i][1] + "/" + ids[i][2] + ids[i][3] + "/" + ids[i][4] + ids[i][5] + ids[i][6] + ids[i][7];
+		$(date).text(date_str);
+
+		const title = $("<div>");
+		title.attr("class", "entry-title");
+		title.html(titles[i]);
+
+		const check = $("<div>");
+		check.attr("class", "entry-check");
+		$(check).text("Click to check!");
+
+		base.append(date);
+		base.append(title);
+		base.append(check);
+
+		news.append(base);
+	}
+</script>
