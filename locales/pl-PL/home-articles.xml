@@ -1,16 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root>
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> 1664d74 (New article.)
-	<title id="13092026-0">Rozwój postępuje: kamień milowy 0.0.1 osiągnięty</title>
-	<title id="30072026-0">Redona od teraz jest open source</title>
-=======
-	<title id="30072026-0">Redona od teraz jest open source.</title>
->>>>>>> 9b72a30 (Added articles.)
-=======
-	<title id="30072026-0">Redona od teraz jest open source</title>
->>>>>>> c7f1b58 (Did some tweaks for main page and added initial Redona API reference page.)
+	<title id="08122026-0">New milestone - RPH SDK</title>
+	<title id="30072026-0">Redona is open source</title>
 </root>

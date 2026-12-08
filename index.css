@@ -1,19 +1,5 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> 1664d74 (New article.)
 @import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&display=swap');
 
-<<<<<<< HEAD
-/*@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Trade+Winds&display=swap');*/
-
-<<<<<<< HEAD
-=======
->>>>>>> bd555bb (Fix for non-loading fonts on Opera GX.)
-=======
->>>>>>> 1664d74 (New article.)
-=======
->>>>>>> a6e22f8 (Clean work tree after resolving conflicts.)
 @keyframes bar_animation
 {
 	from
@@ -33,18 +19,8 @@ body
 	width: 100%;
 	overflow-x: hidden;
 	scrollbar-width: thin;
-<<<<<<< HEAD
-<<<<<<< HEAD
 	font-family: "Inter Tight";
 	font-weight: 300;
-=======
-	font-family: 'Spline Sans', sans-serif;
-	font-weight: 100;
->>>>>>> 6ef1b98 (Reformatted home page.)
-=======
-	font-family: "Inter Tight";
-	font-weight: 300;
->>>>>>> 1664d74 (New article.)
 	color: #b1b1b1;
 	min-height: 100vh;
 	height: 100vh;
@@ -112,14 +88,8 @@ body
 {
 	flex: 1;
 	width: 100%;
-<<<<<<< HEAD
 	float: left;
-<<<<<<< HEAD
-<<<<<<< HEAD
 	min-height: calc(100vh - 106px);
-=======
-	height: fit-content;
->>>>>>> be4c0c5 (Completely redesigned page architecture.)
 }
 .mail
 {
@@ -129,64 +99,19 @@ body
 .mail:hover
 {
 	color: white;
-<<<<<<< HEAD
-=======
-	min-height: calc(100vh - 258px);
->>>>>>> fc85dc0 (Added article.)
-=======
-	min-height: calc(100vh - 106px);
->>>>>>> 65d7555 (Added responsive styling.)
-=======
->>>>>>> eb97d43 (Added email contact.)
 }
 .footer
 {
 	width: 100%;
-<<<<<<< HEAD
 	float: right;
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> be4c0c5 (Completely redesigned page architecture.)
 	background-color: #3c3c3c;
 	color: #b1b1b1;
 	font-weight: 300;
-<<<<<<< HEAD
 	
-=======
-	margin-top: 150px;
-=======
->>>>>>> 65d7555 (Added responsive styling.)
-	height: 50px;
-	background-color: #c40000;
-	color: white;
 	text-align: center;
->>>>>>> 6ef1b98 (Reformatted home page.)
-=======
-	background-color: #c40000;
-=======
 	background-color: #3c3c3c;
->>>>>>> 1664d74 (New article.)
-	color: white;
+  color: white;
 	font-weight: 300;
-	
->>>>>>> eb97d43 (Added email contact.)
-	line-height: 50px;
-<<<<<<< HEAD
-<<<<<<< HEAD
-	border-color: white;
-	border-style: solid;
-	border-width: 1px 0px 0px 0px;
-=======
->>>>>>> 65d7555 (Added responsive styling.)
-=======
-	border-color: white;
-	border-style: solid;
-	border-width: 1px 0px 0px 0px;
->>>>>>> 1664d74 (New article.)
-=======
 	text-align: center;
 	border: none;
 	display: flex;
@@ -212,22 +137,12 @@ a
 {
 	text-decoration: none;
 	color: inherit;
->>>>>>> be4c0c5 (Completely redesigned page architecture.)
 }
 @media screen and (width < 1000px)
 {
 	.main_bar-image
 	{
-<<<<<<< HEAD
-<<<<<<< HEAD
 		padding: 10px 0px 10px 0px;
-=======
-		padding-top: 10px;
-		padding-bottom: 10px;
->>>>>>> 65d7555 (Added responsive styling.)
-=======
-		padding: 10px 0px 10px 0px;
->>>>>>> 9c7e90c (Fixed wild bar.)
 		background-repeat: no-repeat;
 		background-position: center;
 		background-image: url('https://storage.googleapis.com/red_eye_bit_studios-public/www/redeyebit-logo-1920.png');
