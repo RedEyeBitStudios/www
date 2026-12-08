@@ -29,27 +29,22 @@
 	</div>
 	<div id="content"></div>
 	<div class="footer">
-		<div style="width: 100%; float: left;">
-			<a href="mailto:cppearl@redeyebit.com" class="mail">
-				E-Mail: cppearl@redeyebit.com
-			</a> 
-			<a href="https://github.com/RedEyeBitStudios" class="mail" target="_blank">GitHub</a>
-				<div class="footer-entry-title">Services</div>
-				<div><a class="mail" href="" target="_blank">Games production</a></div>
-				<div><a class="mail" href="" target="_blank">Redona engine licensing</a></div>
-			</div>
-			<div class="footer-entry" style="width: 250px;">
-				<div class="footer-entry-title">Contact</div>
-				<div><a class="mail" href="mailto:cppearl@redeyebit.com" target="_blank">E-Mail: cppearl@redeyebit.com</a></div>
-			</div>
-			<div class="footer-entry" style="width: 150px;">
-				<div class="footer-entry-title">Other links</div>
-				<a class="mail" href="https://github.com/RedEyeBitStudios" target="_blank">GitHub</a>
-			</div>
+		<div class="footer-entry" style="width: 210px; display: none;">
+			<div class="footer-entry-title">Services</div>
+			<div><a class="mail" href="" target="_blank">Games production</a></div>
+			<div><a class="mail" href="" target="_blank">Redona engine licensing</a></div>
 		</div>
-		<div style="margin-top: 20px; line-height: 40px; height: 40px; font-size: 12px;">
-			© 2026-2027 Red Eye Bit Studios
+		<div class="footer-entry">
+			<div class="footer-entry-title">Contact</div>
+			<div><a class="mail" href="mailto:cppearl@redeyebit.com" target="_blank">E-Mail: cppearl@redeyebit.com</a></div>
 		</div>
+		<div class="footer-entry">
+			<div class="footer-entry-title">Other links</div>
+			<a class="mail" href="https://github.com/RedEyeBitStudios" target="_blank">GitHub</a>
+		</div>
+	</div>
+	<div class="footer" style="padding-top: 20px; line-height: 40px; height: 40px; font-size: 12px; text-align: center; display: block;">
+		© 2026-2027 Red Eye Bit Studios
 	</div>
 	<script>
 		{
@@ -65,8 +60,8 @@
 			$.get(content_path, function(data)
 			{
 				$("#content").html(data);
-			})
+			});
 		}
-	</div>
+	</script>
 </body>
 </html>

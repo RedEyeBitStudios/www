@@ -21,11 +21,10 @@ body
 	scrollbar-width: thin;
 	font-family: "Inter Tight";
 	font-weight: 300;
-	color: #b1b1b1;
-	min-height: 100vh;
-	height: 100vh;
+	color: #3c3c3c;
 	display: flex;
 	flex-direction: column;
+	height: 100vh;
 
 	-webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
@@ -33,15 +32,16 @@ body
 .main_bar
 {
 	width: 100%;
-	height: max-content;
+	height: fit-content;
 	display: flex;
 	box-shadow: 0px 0px 20px rgb(102, 102, 102);
 	font-weight: 300;
+	color: #b1b1b1;
 	background-color: #3c3c3c;
 }
 .background_image_generic
 {
-	background-size: contain; 
+	background-size: contain;
 	background-repeat: no-repeat;
 	background-position: center;
 }
@@ -88,8 +88,6 @@ body
 {
 	flex: 1;
 	width: 100%;
-	float: left;
-	min-height: calc(100vh - 106px);
 }
 .mail
 {
@@ -103,25 +101,21 @@ body
 .footer
 {
 	width: 100%;
-	float: right;
 	background-color: #3c3c3c;
+	height: fit-content;
 	color: #b1b1b1;
-	font-weight: 300;
-	
-	text-align: center;
-	background-color: #3c3c3c;
-  color: white;
 	font-weight: 300;
 	text-align: center;
 	border: none;
 	display: flex;
-	flex-direction: column;
 	line-height: 20px;
 	font-size: 15px;
+	padding-top: 20px;
 }
 .footer-entry
 {
-	width: 280px;
+	margin: auto;
+	width: fit-content;
 	text-align: left;
 	margin-left: 10px;
 	margin-right: 10px;
@@ -140,27 +134,39 @@ a
 }
 @media screen and (width < 1000px)
 {
+	.main_bar
+	{
+		flex-direction: column;
+	}
 	.main_bar-image
 	{
-		padding: 10px 0px 10px 0px;
+		padding: 20px 0px 20px 0px;
 		background-repeat: no-repeat;
 		background-position: center;
 		background-image: url('https://storage.googleapis.com/red_eye_bit_studios-public/www/redeyebit-logo-1920.png');
 		width: 100%;
-		max-height: 40px;
+		height: 30px;
 		background-color: white;
 		cursor: pointer;
 		opacity: 1.0;
 	}
+	.section
+	{
+		margin: auto;
+		max-width: 95%;
+	}
+	.footer
+	{
+		flex-direction: column;
+	}
+	.main_bar
+	{
+		flex-direction: column;
+	}
 	.main_bar-entry
 	{
-		background-color: inherit;
-		color: inherit;
-		line-height: 50px;
-		padding: 0px;
 		width: 100%;
-		height: fit-content;
-		display: block;
-		border: inherit;
+		border: none;
+		padding: 0;
 	}
 }
