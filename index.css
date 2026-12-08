@@ -4,6 +4,7 @@
 >>>>>>> 1664d74 (New article.)
 @import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&display=swap');
 
+<<<<<<< HEAD
 /*@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Trade+Winds&display=swap');*/
 
 <<<<<<< HEAD
@@ -11,6 +12,8 @@
 >>>>>>> bd555bb (Fix for non-loading fonts on Opera GX.)
 =======
 >>>>>>> 1664d74 (New article.)
+=======
+>>>>>>> a6e22f8 (Clean work tree after resolving conflicts.)
 @keyframes bar_animation
 {
 	from
@@ -29,7 +32,6 @@ body
 	margin: 0px;
 	width: 100%;
 	overflow-x: hidden;
-	/*overflow-y: scroll;*/
 	scrollbar-width: thin;
 <<<<<<< HEAD
 <<<<<<< HEAD
